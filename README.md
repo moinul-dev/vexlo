@@ -2,7 +2,7 @@
 
 ## ⬇️ [Download Vexlo-1.0.apk](https://github.com/moinul-dev/vexlo/releases/latest/download/Vexlo-1.0.apk)
 
-**Website:** https://getvexlo.pages.dev
+**Website:** https://vexlo.moinulstudio.xyz
 
 Download the APK above, open it on your Android phone, and install (allow
 "Install from this source" if Android asks). Then tap the power button to connect.
